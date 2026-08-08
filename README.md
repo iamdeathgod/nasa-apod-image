@@ -38,10 +38,10 @@ A simple web app that fetches NASA's **Astronomy Picture of the Day (APOD)** and
 
 ## Future improvements
 
-- [ ] Style with CSS for a "space" theme
-- [ ] Add a button to view previous days' pictures
-- [ ] Handle days where APOD is a video instead of an image
-- [ ] Add a loading spinner while the image fetches
+- [✔] Style with CSS for a "space" theme
+- [✔] Add a button to view previous days' pictures
+- [✔] Handle days where APOD is a video instead of an image
+- [✔] Add a loading spinner while the image fetches
 
 ## Credits
 
