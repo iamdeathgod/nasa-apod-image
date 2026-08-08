@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA APOD IMAGE VIEWER </title>
+</head>
+<body>
+    <h1>NASA APOD IMAGE VIEWER </h1>
+    <img id="apod-image" src="" alt="NASA APOD Image" width="600">  
+    <p id="apod-description">Loading Today's Picture ...</p>
+
+</body>
+<script src="config.js"></script>
+<script>
+    // JavaScript code for fetching and displaying APOD image would go here
+    fetch(`https://api.nasa.gov/planetary/apod?api_key=${API_KEY}`)
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("apod-image").src = data.url;
+            document.getElementById("apod-description").textContent = data.explanation;
+        })
+        .catch(error => {
+            console.error("Error fetching APOD data:", error);
+            document.getElementById("apod-description").textContent = "Failed to load today's picture.";
+        });
+</script>
+</html>
