@@ -3,7 +3,8 @@ const today = new Date();
 const year = today.getFullYear();
 const month = today.getMonth(); // 0 = January , 11 = December
 const daysInMonth = new Date(year, month + 1, 0).getDate(); // Get number of days in the current month
-
+const monthName = today.toLocaleString('default', { month: 'long' });
+document.getElementById("month-label").textContent = `${monthName} ${year}`;
 for (let day = 1; day <= daysInMonth; day++) {
     const btn = document.createElement("button");
     btn.textContent = day;
