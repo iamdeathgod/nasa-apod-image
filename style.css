@@ -1,0 +1,29 @@
+body {
+    background-color: black;
+    text-align: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+h1 {
+    color: crimson;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+p {
+    color: #e0e0e0;
+}
+
+#apod-image {
+    max-width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+    margin-top: 20px;
+}
+
+#apod-description {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+    padding: 0 20px;
+}
