@@ -23,11 +23,14 @@ A simple web app that fetches NASA's **Astronomy Picture of the Day (APOD)** and
 - JavaScript (vanilla, no frameworks)
 - [NASA APOD API](https://api.nasa.gov/)
 
+## Live Test 
+- https://iamdeathgod.github.io/nasa-apod-image/
+
 ## How to run it locally
 
 1. Clone this repo:
    ```
-   git clone https://github.com/YOUR_USERNAME/nasa-apod-viewer.git
+   git clone https://github.com/iamdeathgod/nasa-apod-image
    ```
 2. Get a free API key from [api.nasa.gov](https://api.nasa.gov/)
 3. Create a file called `config.js` in the project folder:

@@ -11,12 +11,16 @@
         <div class="main-content">
             <h1>NASA APOD IMAGE VIEWER </h1>
             <div id="loader" class="loader"></div>
-             <img id="apod-image" src="" alt="NASA APOD Image" width="600">
+            <img id="apod-image" src="" alt="NASA APOD Image" width="600" loading="eager" decoding="async" fetchpriority="high">
             <p id="apod-description">Loading Today's Picture ...</p>
         </div>
         <div class="sidebar">
             <h2> Past Pictures </h2>
-            <div id="month-label"></div> 
+            <div class="month-nav">
+                <button id="prev-month" type="button" aria-label="Previous month">←</button>
+                <div id="month-label"></div>
+                <button id="next-month" type="button" aria-label="Next month">→</button>
+            </div>
             <div id="calendar"></div>
         </div>
     </div>

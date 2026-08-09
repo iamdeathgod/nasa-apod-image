@@ -42,10 +42,13 @@ h1 {
 
 #apod-image {
     max-width: 100%;
+    min-height: 320px;
+    object-fit: cover;
     border-radius: 6px;
     border: 1px solid rgba(0, 255, 200, 0.4);
     box-shadow: 0 0 20px rgba(0, 255, 200, 0.25);
     margin-top: 10px;
+    background: rgba(5, 8, 13, 0.7);
 }
 
 #apod-description {
@@ -84,6 +87,40 @@ h1 {
     margin-top: 15px;
 }
 
+.month-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 12px 0 8px;
+}
+
+.month-nav button {
+    background-color: transparent;
+    color: #a8d8cc;
+    border: 1px solid rgba(0, 255, 200, 0.3);
+    border-radius: 4px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.month-nav button:hover:not(:disabled) {
+    background-color: rgba(0, 255, 200, 0.15);
+    border-color: #00ffc8;
+    color: #00ffc8;
+}
+
+.month-nav button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+#month-label {
+    font-weight: bold;
+    color: #00ffc8;
+}
+
 #calendar button {
     background-color: transparent;
     color: #a8d8cc;
@@ -106,6 +143,13 @@ h1 {
     border-color: #00ffc8;
     color: #05080d;
     font-weight: bold;
+}
+
+#calendar button.disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    border-color: rgba(168, 216, 204, 0.25);
+    color: #6a817c;
 }
 .loader {
   width: 64px;
